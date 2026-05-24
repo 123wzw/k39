@@ -1,0 +1,16 @@
+syntax = "proto3";
+
+package timeseries;
+
+message DataPoint {
+  int64 timestamp = 1;
+  double value = 2;
+  string metric = 3;
+  map<string, string> tags = 4;
+  int64 ttl = 5;
+  int64 expire_at = 6;
+}
+
+message DataPointList {
+  repeated DataPoint points = 1;
+}

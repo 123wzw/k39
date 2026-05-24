@@ -1,0 +1,29 @@
+{
+  "name": "tsdb-cli",
+  "version": "1.0.0",
+  "main": "lib/tsdb.js",
+  "bin": {
+    "tsdb": "./bin/tsdb.js"
+  },
+  "type": "commonjs",
+  "scripts": {
+    "start": "node bin/tsdb.js",
+    "test": "node test.js"
+  },
+  "keywords": [
+    "timeseries",
+    "database",
+    "leveldb",
+    "protobuf",
+    "cli"
+  ],
+  "author": "",
+  "license": "ISC",
+  "description": "A simple time series database CLI tool built with LevelDB and Protobuf",
+  "dependencies": {
+    "chalk": "^4.1.2",
+    "level": "^10.0.0",
+    "protobufjs": "^8.4.2",
+    "yargs": "^17.7.2"
+  }
+}
